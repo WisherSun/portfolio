@@ -1,11 +1,10 @@
 // Everything personal lives here. Links left as '' are not clickable yet.
 export const site = {
   name: 'Olena Kolomiichuk',
-  email: 'hello@olenak.design',
+  email: 'lenafcdk@gmail.com',
   location: 'Ischia, Italy',
-  // Put the PDF in /public and set e.g. '/olena-kolomiichuk-cv.pdf'.
-  // While empty, "Download CV" opens an email requesting the CV.
-  cvUrl: '',
+  // PDF in /public. If left empty, "Download CV" opens an email requesting the CV.
+  cvUrl: '/Olena_Kolomiichuk_Graphic_Designer_CV.pdf',
 }
 
 export const navItems = [
@@ -20,12 +19,12 @@ export const metrics = [
   {
     label: 'Global Impact',
     value: '3,300+',
-    text: 'Design assets and vector collections published across international marketplaces.',
+    text: 'Design assets published on international marketplaces.',
   },
   {
     label: 'Experience',
     value: '7 Years',
-    text: 'In graphic design, typography, packaging, and art direction for brand studios.',
+    text: 'In graphic design, with work on Freepik, Shutterstock, and Envato Elements.',
   },
   {
     label: 'Dual Discipline',
@@ -36,13 +35,69 @@ export const metrics = [
 ]
 
 export const tools = [
-  'Figma', 'Illustrator', 'Photoshop', 'Claude',
-  'Google Stitch', 'HTML & CSS', 'JavaScript', 'React',
+  'Figma', 'Illustrator', 'Photoshop', 'Claude', 'Google Stitch', 'HTML & CSS',
+  'JavaScript', 'React', 'REST API', 'Supabase', 'Git',
+]
+
+export const languages = [
+  'Italian — Good command', 'English — B1–B2', 'Ukrainian — Native', 'Russian — Advanced',
+]
+
+export const experience = [
+  {
+    period: '2019 – Present',
+    title: 'Graphic Content Contributor',
+    place: 'Freepik, Shutterstock',
+    note: '3,300+ design assets published',
+  },
+  {
+    period: '2022 – 2024',
+    title: 'Graphic Designer (Freelance)',
+    place: 'Envato Elements',
+    note: 'Designed graphic assets for the marketplace',
+  },
+  {
+    period: '2024 – 2026',
+    title: 'Front-End Development Teacher',
+    place: '“LOGIKA” Programming School, Ukraine',
+    note: 'Taught HTML, CSS and JavaScript to students',
+  },
+  {
+    period: 'Oct 2024 – Feb 2025',
+    title: 'Front-End Developer (Trainee)',
+    place: 'GDP Analytics, Italy',
+    note: 'Front-end development of web interfaces',
+  },
+  {
+    period: 'Dec 2025 – Jun 2026',
+    title: 'Software Engineer',
+    place: 'Trypillia Paper and Cardboard Mill, Ukraine',
+    note: 'Backend development and database management',
+  },
+]
+
+export const education = [
+  {
+    period: 'Sep 2023 – Dec 2024',
+    title: 'Master’s Degree in Computer Science',
+    place: 'State University “Kyiv Aviation Institute”, Kyiv, Ukraine',
+  },
+  {
+    period: 'Sep 2014 – May 2017',
+    title: 'Bachelor’s Degree in Construction',
+    place: 'Kyiv National University of Construction and Architecture',
+  },
+  {
+    period: 'Sep 2010 – May 2014',
+    title: 'Junior Specialist Diploma in Building Design',
+    place:
+      'College of Construction, Architecture and Design, Kyiv National University of Construction and Architecture',
+  },
 ]
 
 export const socials = [
-  { label: 'Portfolio', name: 'Freepik', note: '3,000+ Assets', url: '' },
-  { label: 'Inspiration', name: 'Pinterest', note: 'Boards & Type', url: '' },
-  { label: 'Development', name: 'GitHub', note: 'Code Repos', url: '' },
-  { label: 'Network', name: 'LinkedIn', note: 'Professional', url: '' },
+  { label: 'Portfolio', name: 'Freepik', note: '3,300+ Assets', url: 'https://magnific.com/author/user16565305' },
+  { label: 'Inspiration', name: 'Pinterest', note: 'Boards & Type', url: 'https://www.pinterest.com/SunWisher_/' },
+  { label: 'Development', name: 'GitHub', note: 'Code Repos', url: 'https://github.com/WisherSun' },
+  { label: 'Network', name: 'LinkedIn', note: 'Professional', url: 'https://www.linkedin.com/in/olena-kolomiichuk/' },
 ]

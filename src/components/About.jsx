@@ -1,5 +1,18 @@
-import { site, tools } from '../data/site.js'
+import { languages, site, tools } from '../data/site.js'
 import SectionTitle from './SectionTitle.jsx'
+
+function Chips({ title, items }) {
+  return (
+    <div className="about__chips">
+      <h4 className="about__chips-title label-sm">{title}</h4>
+      <ul>
+        {items.map((item) => (
+          <li key={item} className="label-sm">{item}</li>
+        ))}
+      </ul>
+    </div>
+  )
+}
 
 export default function About() {
   return (
@@ -9,9 +22,9 @@ export default function About() {
         <figure className="about__photo">
           <img
             src="/images/portrait.webp"
-            alt="Olena Kolomiichuk at a desk in the studio"
-            width="1024"
-            height="1024"
+            alt="Portrait of Olena Kolomiichuk"
+            width="870"
+            height="870"
             loading="lazy"
           />
           <figcaption className="label-sm">{site.name}</figcaption>
@@ -19,29 +32,22 @@ export default function About() {
         <div>
           <p className="label-sm red">The Background</p>
           <h3 className="about__lead">
-            A pure hybrid discipline of classical print craft and contemporary digital interaction.
+            A hybrid discipline of design craft and contemporary digital interaction.
           </h3>
           <div className="about__text">
             <p>
-              My creative trajectory began in traditional typography, layout architecture, and
-              visual identity systems. Over seven years of hands-on practice, I developed an
-              obsession with the subtle spatial dynamics that give letterforms rhythm, weight, and
-              emotional authority.
+              I’m an experienced graphic designer focused on typography and visual identity, and I
+              also draw by hand. Since 2019 I have published more than 3,300 design assets on
+              Freepik and Shutterstock, and I have designed for Envato Elements.
             </p>
             <p>
-              That discipline naturally expanded into vector illustration and digital stock
-              curation — publishing thousands of commercial assets used by brands across the globe.
-              Rather than handing off static prototypes, I learned to write front-end code, ensuring
-              that editorial intent, typographic scale, and micro-interactions transition seamlessly
-              into the browser.
+              I’m studying front-end development to combine design with code. I hold a Master’s
+              degree in Computer Science and have taught HTML, CSS and JavaScript. I love new
+              challenges.
             </p>
           </div>
-          <h4 className="about__tools-title label-sm">Core Tools &amp; Technologies</h4>
-          <ul className="about__tools">
-            {tools.map((tool) => (
-              <li key={tool} className="label-sm">{tool}</li>
-            ))}
-          </ul>
+          <Chips title="Core Tools &amp; Technologies" items={tools} />
+          <Chips title="Languages" items={languages} />
         </div>
       </div>
     </section>
