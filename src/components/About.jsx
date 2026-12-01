@@ -1,39 +1,23 @@
-import { languages, site, tools } from '../data/site.js'
+import { site, skillGroups } from '../data/site.js'
 import SectionTitle from './SectionTitle.jsx'
-
-function Chips({ title, items }) {
-  return (
-    <div className="about__chips">
-      <h4 className="about__chips-title label-sm">{title}</h4>
-      <ul>
-        {items.map((item) => (
-          <li key={item} className="label-sm">{item}</li>
-        ))}
-      </ul>
-    </div>
-  )
-}
 
 export default function About() {
   return (
     <section className="section container" id="about">
-      <SectionTitle>About Olena</SectionTitle>
-      <div className="about__grid">
-        <figure className="about__photo">
+      <SectionTitle>About me</SectionTitle>
+      <div className="about__intro">
+        <div className="about__photo">
           <img
             src="/images/portrait.webp"
             alt="Portrait of Olena Kolomiichuk"
-            width="870"
-            height="870"
+            width="740"
+            height="873"
             loading="lazy"
           />
-          <figcaption className="label-sm">{site.name}</figcaption>
-        </figure>
+        </div>
         <div>
-          <p className="label-sm red">The Background</p>
-          <h3 className="about__lead">
-            A hybrid discipline of design craft and contemporary digital interaction.
-          </h3>
+          <h3 className="about__name">{site.name}</h3>
+          <p className="about__role">{site.role}</p>
           <div className="about__text">
             <p>
               I’m an experienced graphic designer focused on typography and visual identity, and I
@@ -46,9 +30,24 @@ export default function About() {
               challenges.
             </p>
           </div>
-          <Chips title="Core Tools &amp; Technologies" items={tools} />
-          <Chips title="Languages" items={languages} />
         </div>
+      </div>
+      <div className="skills">
+        {skillGroups.map(({ title, items }) => (
+          <div key={title} className="skills__row">
+            <h4 className="skills__title">{title}</h4>
+            <ul className="skills__list">
+              {items.map(({ name, level }) => (
+                <li key={name}>
+                  <span>
+                    {name}
+                    {level && <span className="skills__level"> — {level}</span>}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </div>
     </section>
   )

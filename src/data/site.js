@@ -1,8 +1,9 @@
 // Everything personal lives here. Links left as '' are not clickable yet.
 export const site = {
   name: 'Olena Kolomiichuk',
+  role: 'Graphic Designer',
   email: 'lenafcdk@gmail.com',
-  location: 'Ischia, Italy',
+  location: 'Ukraine',
   // PDF in /public. If left empty, "Download CV" opens an email requesting the CV.
   cvUrl: '/Olena_Kolomiichuk_Graphic_Designer_CV.pdf',
 }
@@ -34,13 +35,31 @@ export const metrics = [
   },
 ]
 
-export const tools = [
-  'Figma', 'Illustrator', 'Photoshop', 'Claude', 'Google Stitch', 'HTML & CSS',
-  'JavaScript', 'React', 'REST API', 'Supabase', 'Git',
-]
-
-export const languages = [
-  'Italian — Good command', 'English — B1–B2', 'Ukrainian — Native', 'Russian — Advanced',
+export const skillGroups = [
+  {
+    title: 'Design',
+    items: [{ name: 'Figma' }, { name: 'Adobe Illustrator' }, { name: 'Adobe Photoshop' }],
+  },
+  {
+    title: 'Development',
+    items: [
+      { name: 'HTML & CSS' }, { name: 'JavaScript' }, { name: 'React' },
+      { name: 'REST API' }, { name: 'Supabase' }, { name: 'Git' },
+    ],
+  },
+  {
+    title: 'AI tools',
+    items: [{ name: 'Claude' }, { name: 'Google Stitch' }],
+  },
+  {
+    title: 'Languages',
+    items: [
+      { name: 'Italian', level: 'Good command' },
+      { name: 'English', level: 'B1–B2' },
+      { name: 'Ukrainian', level: 'Native' },
+      { name: 'Russian', level: 'Advanced' },
+    ],
+  },
 ]
 
 export const experience = [
@@ -78,16 +97,19 @@ export const experience = [
 
 export const education = [
   {
+    year: 2024,
     period: 'Sep 2023 – Dec 2024',
     title: 'Master’s Degree in Computer Science',
     place: 'State University “Kyiv Aviation Institute”, Kyiv, Ukraine',
   },
   {
+    year: 2017,
     period: 'Sep 2014 – May 2017',
     title: 'Bachelor’s Degree in Construction',
     place: 'Kyiv National University of Construction and Architecture',
   },
   {
+    year: 2014,
     period: 'Sep 2010 – May 2014',
     title: 'Junior Specialist Diploma in Building Design',
     place:

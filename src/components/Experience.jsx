@@ -1,28 +1,9 @@
-import { useEffect, useRef } from 'react'
 import { experience } from '../data/site.js'
+import { useReveal } from '../useReveal.js'
 import SectionTitle from './SectionTitle.jsx'
 
-const STAGGER_MS = 100
-
 export default function Experience() {
-  const listRef = useRef(null)
-
-  // Entries drop in when they enter the screen and reset when they leave it.
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        let order = 0
-        for (const { target, isIntersecting } of entries) {
-          const delay = isIntersecting ? order++ * STAGGER_MS : 0
-          target.style.setProperty('--delay', `${delay}ms`)
-          target.classList.toggle('journey__item--visible', isIntersecting)
-        }
-      },
-      { threshold: 0.2 },
-    )
-    for (const item of listRef.current.children) observer.observe(item)
-    return () => observer.disconnect()
-  }, [])
+  const listRef = useReveal()
 
   return (
     <section className="section container" id="experience">
