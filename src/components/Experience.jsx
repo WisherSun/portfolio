@@ -13,7 +13,7 @@ export default function Experience() {
           <li key={title} className="journey__item">
             <div className="journey__content">
               <span className="journey__dot" />
-              <h3 className="headline-sm red">{title}</h3>
+              <h3 className="headline-sm accent">{title}</h3>
               <p className="journey__place">{place}</p>
               <p className="journey__period label-sm">{period}</p>
               <p className="journey__note">{note}</p>

@@ -27,7 +27,7 @@ export default function Hero({ onExplore }) {
         <p className="hero__disciplines">
           {disciplines.map((item, i) => (
             <Fragment key={item}>
-              {i > 0 && <span className="red" aria-hidden="true">/</span>}
+              {i > 0 && <span className="accent" aria-hidden="true">/</span>}
               <span>{item}</span>
             </Fragment>
           ))}

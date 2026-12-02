@@ -30,7 +30,7 @@ export default function Contact() {
             Open for freelance brand identities, typography commissions, and front-end development
             collaborations.
           </p>
-          <a className="button button--red contact__cta label-md" href={`mailto:${site.email}`}>
+          <a className="button button--accent contact__cta label-md" href={`mailto:${site.email}`}>
             <Icon name="mail" />
             <span>Get in Touch ({site.email})</span>
           </a>
@@ -40,7 +40,7 @@ export default function Contact() {
             ))}
           </div>
           <p className="contact__location label-sm">
-            <Icon name="pin" size={16} className="red" />
+            <Icon name="pin" size={16} className="accent" />
             Based in {site.location} · Working Worldwide
           </p>
         </div>

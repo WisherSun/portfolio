@@ -40,7 +40,7 @@ export default function ProjectDialog({ project, position, total, onStep, onClos
           <Icon name="close" />
         </button>
         <div className="dialog__body">
-          <p className="label-sm red">{project.badge} · {project.year}</p>
+          <p className="label-sm accent">{project.badge} · {project.year}</p>
           <h2 className="dialog__title" id="dialog-title">{project.title}</h2>
           <p>{project.text}</p>
           <p className="dialog__meta label-sm">{project.meta}</p>

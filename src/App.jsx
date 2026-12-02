@@ -18,15 +18,15 @@ export default function App() {
 
   return (
     <>
-      <a className="skip-link" href="#works">Skip to works</a>
+      <a className="skip-link" href="#about">Skip to content</a>
       <Header />
       <main>
         <Hero onExplore={() => openProject(projects, 0)} />
-        <Works onOpen={openProject} />
-        <Metrics />
         <About />
+        <Metrics />
         <Experience />
         <Education />
+        <Works onOpen={openProject} />
         <Contact />
       </main>
       <Footer />

@@ -50,9 +50,9 @@ export default function Header() {
                 {label}
               </a>
             ))}
-            <a className="button button--red nav__cv label-md" {...cvLink}>Download CV</a>
+            <a className="button button--accent nav__cv label-md" {...cvLink}>Download CV</a>
           </nav>
-          <a className="button button--red header__cv label-md" {...cvLink}>Download CV</a>
+          <a className="button button--accent header__cv label-md" {...cvLink}>Download CV</a>
           <img className="header__avatar" src="/images/avatar.webp" alt="" width="32" height="32" />
         </div>
       </div>

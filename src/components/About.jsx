@@ -1,7 +1,10 @@
 import { site, skillGroups } from '../data/site.js'
+import { useReveal } from '../useReveal.js'
 import SectionTitle from './SectionTitle.jsx'
 
 export default function About() {
+  const skillsRef = useReveal()
+
   return (
     <section className="section container" id="about">
       <SectionTitle>About me</SectionTitle>
@@ -32,13 +35,13 @@ export default function About() {
           </div>
         </div>
       </div>
-      <div className="skills">
+      <div className="skills" ref={skillsRef}>
         {skillGroups.map(({ title, items }) => (
           <div key={title} className="skills__row">
             <h4 className="skills__title">{title}</h4>
             <ul className="skills__list">
-              {items.map(({ name, level }) => (
-                <li key={name}>
+              {items.map(({ name, level }, i) => (
+                <li key={name} style={{ '--i': i }}>
                   <span>
                     {name}
                     {level && <span className="skills__level"> — {level}</span>}
