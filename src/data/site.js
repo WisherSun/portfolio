@@ -3,6 +3,8 @@ export const site = {
   name: 'Olena Kolomiichuk',
   role: 'Graphic Designer',
   email: 'lenafcdk@gmail.com',
+  phone: '+380951794650',
+  phoneLabel: '+380 95 179 46 50',
   location: 'Ukraine',
   // PDF in /public. If left empty, "Download CV" opens an email requesting the CV.
   cvUrl: '/Olena_Kolomiichuk_Graphic_Designer_CV.pdf',
