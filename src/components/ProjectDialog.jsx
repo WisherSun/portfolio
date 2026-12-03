@@ -40,10 +40,24 @@ export default function ProjectDialog({ project, position, total, onStep, onClos
           <Icon name="close" />
         </button>
         <div className="dialog__body">
-          <p className="label-sm accent">{project.badge} · {project.year}</p>
+          <p className="label-sm accent">
+            {project.badge}
+            {project.year && ` · ${project.year}`}
+          </p>
           <h2 className="dialog__title" id="dialog-title">{project.title}</h2>
           <p>{project.text}</p>
+          {project.credits && <p className="dialog__credits">{project.credits}</p>}
           <p className="dialog__meta label-sm">{project.meta}</p>
+          {project.url && (
+            <a
+              className="button button--accent dialog__link label-md"
+              href={project.url}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Visit the site <Icon name="external" size={16} />
+            </a>
+          )}
           <div className="dialog__nav">
             <span className="label-sm">{pad(position)} / {pad(total)}</span>
             <span className="dialog__buttons">

@@ -22,8 +22,8 @@ export default function App() {
       <Header />
       <main>
         <Hero onExplore={() => openProject(projects, 0)} />
-        <About />
         <Metrics />
+        <About />
         <Experience />
         <Education />
         <Works onOpen={openProject} />

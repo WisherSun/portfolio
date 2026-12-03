@@ -7,7 +7,7 @@
   --meta: #4a4a48;
   --line: #e5e2de;
   --cream: #f6f3ef;
-  --blush: #f7ecee;
+  --tint: #ecf7f7;
   --white: #fff;
   --header: 5rem;
   --margin: 1.25rem;
@@ -137,19 +137,21 @@ ul { padding: 0; list-style: none; }
 .dialog { width: min(64rem, calc(100vw - 2.5rem)); max-width: none; max-height: calc(100dvh - 2.5rem); margin: auto; padding: 0; border: 0; overflow: auto; background: var(--white); color: var(--body); animation: fade 0.2s ease-out; }
 .dialog::backdrop { background: rgb(28 28 26 / 0.8); }
 .dialog__inner { position: relative; }
-.dialog__image { width: 100%; height: auto; max-height: 60dvh; object-fit: cover; }
+.dialog__image { width: 100%; height: auto; max-height: 60dvh; object-fit: cover; object-position: top; }
 .dialog__close { position: absolute; top: 0.75rem; right: 0.75rem; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; background: var(--white); color: var(--ink); transition: background-color 0.15s, color 0.15s; }
 .dialog__close:hover { background: var(--accent); color: var(--white); }
 .dialog__body { padding: 1.5rem; }
 .dialog__title { margin-block: 0.25rem 0.75rem; color: var(--ink); font-size: 1.75rem; line-height: 2.25rem; letter-spacing: 0.04em; text-transform: uppercase; }
 .dialog__meta { margin-top: 1rem; color: var(--meta); }
+.dialog__credits { margin-top: 0.75rem; color: var(--ink); font-weight: 600; }
+.dialog__link { margin-top: 1.5rem; }
 .dialog__nav { display: flex; align-items: center; justify-content: space-between; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
 .dialog__buttons { display: flex; gap: 0.25rem; }
 .dialog__buttons button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; background: var(--cream); color: var(--ink); transition: background-color 0.15s, color 0.15s; }
 .dialog__buttons button:hover { background: var(--accent); color: var(--white); }
 
 /* Metrics */
-.metrics { margin-block: 2rem; padding-block: 4rem; background: var(--blush); }
+.metrics { margin-block: 2rem; padding-block: 4rem; background: var(--tint); }
 .metrics__grid { display: grid; gap: 2rem; }
 .metrics__value { margin-bottom: 0.25rem; font-size: 3.25rem; font-weight: 700; line-height: 4.5rem; letter-spacing: -0.025em; }
 .metrics__value--compact { margin-top: 0.75rem; font-size: 2.25rem; line-height: 2.75rem; text-transform: uppercase; }
@@ -163,7 +165,7 @@ ul { padding: 0; list-style: none; }
 .about__role { margin-block: 0.25rem 1.5rem; color: var(--accent); font-size: 1.375rem; font-weight: 700; line-height: 2rem; }
 .about__text { display: grid; gap: 1rem; max-width: 42rem; color: var(--body); font-size: 1.125rem; line-height: 1.75rem; }
 
-.skills { overflow: hidden; margin-top: 3rem; padding: 0.5rem 1.5rem; background: var(--blush); }
+.skills { overflow: hidden; margin-top: 3rem; padding: 0.5rem 1.5rem; background: var(--tint); }
 .skills__row { display: grid; gap: 0.5rem; padding-block: 1.25rem; }
 .skills__row + .skills__row { border-top: 1px solid rgb(11 122 117 / 0.2); }
 .skills__title { font-size: 1rem; font-weight: 700; line-height: 1.75rem; letter-spacing: 0.02em; text-transform: uppercase; }
@@ -190,7 +192,7 @@ ul { padding: 0; list-style: none; }
 /* Education */
 .degrees { display: grid; gap: 1.5rem; padding: 0; list-style: none; }
 .degrees__item { --delay: 0ms; display: grid; }
-.degree { position: relative; isolation: isolate; overflow: hidden; padding: 2rem 1.5rem; background: var(--blush); opacity: 0; transform: translateY(60px); transition: opacity 1.4s var(--delay), transform 1.4s cubic-bezier(0.5, 0, 0, 1) var(--delay); }
+.degree { position: relative; isolation: isolate; overflow: hidden; padding: 2rem 1.5rem; background: var(--tint); opacity: 0; transform: translateY(60px); transition: opacity 1.4s var(--delay), transform 1.4s cubic-bezier(0.5, 0, 0, 1) var(--delay); }
 .is-visible .degree { opacity: 1; transform: none; }
 /* Red bar that draws itself along the top */
 .degree::before { content: ''; position: absolute; inset: 0 0 auto; height: 4px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 1.2s cubic-bezier(0.5, 0, 0, 1) calc(var(--delay) + 0.7s); }

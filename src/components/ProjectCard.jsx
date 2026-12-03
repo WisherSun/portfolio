@@ -14,7 +14,7 @@ export default function ProjectCard({ project, onOpen }) {
               {project.title}
             </button>
           </h3>
-          <span className="card__year label-sm">{project.year}</span>
+          {project.year && <span className="card__year label-sm">{project.year}</span>}
         </div>
         <p className="card__text">{project.text}</p>
         <div className="card__foot">

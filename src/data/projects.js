@@ -7,26 +7,28 @@ export const filters = [
 ]
 
 // The image for each project is /public/images/<id>.webp
+// Optional: year (left out if unknown), credits and url (shown in the pop-up).
 export const projects = [
   {
-    id: 'atelier-numerique',
-    title: 'Atelier Numérique',
+    id: 'garden-muse',
+    title: 'Garden Muse',
     category: 'identity',
-    badge: 'Identity & Web',
-    year: 2024,
-    text: 'Custom grotesque typography, holistic modular brand identity system and responsive web application.',
-    meta: 'Type Design / React',
-    alt: 'Laptop showing a minimalist studio website beside beige stationery and business cards',
+    badge: 'Web Design & Development',
+    text: 'Online shop for a floral atelier: bouquets, living plants and seasonal stems with same-day delivery.',
+    meta: 'Design / Development',
+    credits: 'Designed and developed end to end: visual design, application logic, database and development.',
+    url: 'https://gardenmuse.netlify.app/',
+    alt: 'Laptop showing the Garden Muse florist website',
   },
   {
-    id: 'kromatik-specimen',
-    title: 'Kromatik Specimen',
-    category: 'typography',
-    badge: 'Typography',
-    year: 2024,
-    text: 'Experimental variable display font family, open-source glyph system, and limited-run editorial monograph.',
-    meta: 'Font Forge / Print',
-    alt: 'Open type specimen book with expressive letterforms in red and black ink',
+    id: 'lumivo',
+    title: 'Lumivo',
+    category: 'identity',
+    badge: 'Web Design & Development',
+    text: 'Website for a marketing agency: services, projects, pricing and blog for small and medium businesses.',
+    meta: 'Design / Development',
+    url: 'https://marketing-practice.netlify.app/',
+    alt: 'Laptop showing the Lumivo marketing agency website',
   },
   {
     id: 'botanica-herbarium',
