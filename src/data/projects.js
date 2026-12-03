@@ -17,7 +17,7 @@ export const projects = [
     id: 'lumivo',
     title: 'Lumivo',
     badge: 'Web Design & Development',
-    text: 'Website for a marketing agency: services, projects, pricing and blog for small and medium businesses.',
+    text: 'Landing page for a marketing agency: services, projects, pricing and blog for small and medium businesses.',
     meta: 'Design / Development',
     url: 'https://marketing-practice.netlify.app/',
     alt: 'Laptop showing the Lumivo marketing agency website',
