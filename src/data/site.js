@@ -16,21 +16,21 @@ export const navItems = [
 
 export const disciplines = ['Typography', 'Visual Identity', 'Illustration', 'Front-end']
 
+// value parts: a number counts up, { accent } is shown in the accent color, a string is plain.
 export const metrics = [
   {
     label: 'Global Impact',
-    value: '3,300+',
+    value: [3300, { accent: '+' }],
     text: 'Design assets published on international marketplaces.',
   },
   {
     label: 'Experience',
-    value: '7 Years',
+    value: [7, { accent: ' Years' }],
     text: 'In graphic design, with work on Freepik, Shutterstock, and Envato Elements.',
   },
   {
     label: 'Dual Discipline',
-    value: 'Designer & Dev',
-    compact: true,
+    value: ['Designer', { accent: ' & ' }, 'Dev'],
     text: 'Bridging refined aesthetic craft with semantic, accessible front-end web engineering.',
   },
 ]

@@ -35,7 +35,16 @@ export default function ProjectDialog({ project, position, total, onStep, onClos
       onClick={(event) => event.target === ref.current && onClose()}
     >
       <div className="dialog__inner">
-        <img className="dialog__image" src={project.image} alt={project.alt} width="1408" height="768" />
+        {project.full ? (
+          <img
+            className="dialog__image dialog__image--full"
+            src={project.full}
+            alt={project.fullAlt}
+            style={{ background: project.fullBg }}
+          />
+        ) : (
+          <img className="dialog__image" src={project.image} alt={project.alt} width="1408" height="768" />
+        )}
         <button type="button" className="dialog__close" aria-label="Close" onClick={onClose}>
           <Icon name="close" />
         </button>
