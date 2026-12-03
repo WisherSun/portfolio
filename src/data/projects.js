@@ -1,11 +1,3 @@
-export const filters = [
-  { id: 'all', label: 'All' },
-  { id: 'identity', label: 'Visual Identity' },
-  { id: 'typography', label: 'Typography' },
-  { id: 'illustration', label: 'Illustration' },
-  { id: 'stock', label: 'Stock Graphics' },
-]
-
 // The image for each project is /public/images/<id>.webp
 // Optional: year (left out if unknown), credits and url (shown in the pop-up).
 // full: true shows /images/<id>-full.webp uncropped in the pop-up (for a set of images);
@@ -14,7 +6,6 @@ export const projects = [
   {
     id: 'garden-muse',
     title: 'Garden Muse',
-    category: 'identity',
     badge: 'Web Design & Development',
     text: 'Online shop for a floral atelier: bouquets, living plants and seasonal stems with same-day delivery.',
     meta: 'Design / Development',
@@ -25,7 +16,6 @@ export const projects = [
   {
     id: 'lumivo',
     title: 'Lumivo',
-    category: 'identity',
     badge: 'Web Design & Development',
     text: 'Website for a marketing agency: services, projects, pricing and blog for small and medium businesses.',
     meta: 'Design / Development',
@@ -35,7 +25,6 @@ export const projects = [
   {
     id: 'kraina-labels',
     title: 'Kraina Mineral Water',
-    category: 'identity',
     badge: 'Packaging Design',
     text: 'Private-label bottle series for Zakarpatska Kraina mineral water, created for football and hockey clubs, hotels and businesses.',
     meta: 'Packaging / Labels',
@@ -48,7 +37,6 @@ export const projects = [
   {
     id: 'fashion-instagram',
     title: 'Fashion Instagram',
-    category: 'stock',
     badge: 'Social Media Templates',
     text: 'Social media templates for fashion brands: six editable Instagram posts in a soft pastel palette, delivered as PSD, AI and PDF.',
     meta: 'Social Media / Templates',
@@ -60,7 +48,6 @@ export const projects = [
   {
     id: 'fashion-instagram-nude',
     title: 'Nude Fashion Instagram',
-    category: 'stock',
     badge: 'Social Media Templates',
     text: 'Social media templates for fashion brands: six editable Instagram posts in warm nude tones, delivered as PSD, AI and PDF.',
     meta: 'Social Media / Templates',
@@ -72,7 +59,6 @@ export const projects = [
   {
     id: 'fashion-instagram-peach',
     title: 'Peach Fashion Instagram',
-    category: 'stock',
     badge: 'Social Media Templates',
     text: 'Social media templates for fashion and beauty brands: six editable Instagram posts in peach tones with playful geometric accents, delivered as PSD, AI and PDF.',
     meta: 'Social Media / Templates',
@@ -84,7 +70,6 @@ export const projects = [
   {
     id: 'fitness-instagram',
     title: 'Fitness Instagram',
-    category: 'stock',
     badge: 'Social Media Templates',
     text: 'Social media templates for gyms and personal trainers: six editable Instagram posts in bold navy and coral, delivered as PSD, AI and PDF.',
     meta: 'Social Media / Templates',
@@ -96,7 +81,6 @@ export const projects = [
   {
     id: 'conference-instagram',
     title: 'Online Conference Instagram',
-    category: 'stock',
     badge: 'Social Media Templates',
     text: 'Social media templates for webinars and online business events: four editable Instagram posts in teal and warm orange, delivered as PSD, AI and PDF.',
     meta: 'Social Media / Templates',
@@ -106,17 +90,32 @@ export const projects = [
     fullAlt: 'All four Instagram post templates: Online Conference, Webinar Conference, Online Business Conference and Online Conference with date',
   },
   {
-    id: 'serif-and-code',
-    title: 'Serif & Code',
-    category: 'illustration',
-    badge: 'Illustration',
-    year: 2024,
-    text: 'Editorial tech essay illustrations investigating the intersection of historic typography and algorithmic front-end logic.',
-    meta: 'Editorial / Digital Press',
-    alt: 'Illustration of hands sculpting serif letters and geometric code blocks',
+    id: 'seamless-patterns',
+    title: 'Seamless Patterns',
+    badge: 'Pattern Design',
+    text: 'Hand-drawn seamless patterns published on Shutterstock: ginkgo leaves, coffee cups, cacti, cheese, houses and coffee drinks, shown here as notebook covers.',
+    meta: 'Illustration / Surface Pattern',
+    alt: 'Six notebooks with hand-drawn seamless pattern covers on a linen table',
+    full: true,
+    fullBg: '#ecf7f7',
+    fullAlt: 'All six seamless patterns: ginkgo leaves, coffee cups with hearts, cacti, cheese, houses and coffee drinks',
+  },
+  {
+    id: 'wedding-invitations',
+    title: 'Wedding Invitations',
+    badge: 'Print Design',
+    text: 'Save-the-date wedding invitation set with watercolor yellow poppies: four layouts, from handwritten script to gold-foil frames.',
+    meta: 'Print / Stationery',
+    alt: 'Four wedding invitations with yellow watercolor poppies laid out on a sage table',
+    full: true,
+    fullBg: '#d3dacb',
+    fullAlt: 'Four save-the-date wedding invitation designs with yellow watercolor poppies, side by side',
   },
 ].map((project) => ({
   ...project,
   image: `/images/${project.id}.webp`,
   full: project.full ? `/images/${project.id}-full.webp` : null,
 }))
+
+// Filter buttons come from the card tags (badge), in order of first appearance.
+export const filters = ['All', ...new Set(projects.map((p) => p.badge))]

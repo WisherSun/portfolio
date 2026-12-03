@@ -136,17 +136,18 @@ ul { padding: 0; list-style: none; }
 /* Case study dialog */
 .dialog { width: min(64rem, calc(100vw - 2.5rem)); max-width: none; max-height: calc(100dvh - 2.5rem); margin: auto; padding: 0; border: 0; overflow: auto; background: var(--white); color: var(--body); animation: fade 0.2s ease-out; }
 .dialog::backdrop { background: rgb(28 28 26 / 0.8); }
-.dialog__inner { position: relative; }
-.dialog__image { width: 100%; height: auto; max-height: 60dvh; object-fit: cover; object-position: top; }
-.dialog__image--full { max-height: 70dvh; object-fit: contain; background: var(--tint); }
+/* Column layout: the text keeps its height and the image shrinks to whatever is left, so the dialog fits without scrolling. */
+.dialog__inner { position: relative; display: flex; flex-direction: column; max-height: calc(100dvh - 2.5rem); }
+.dialog__image { flex: 0 1 auto; width: 100%; height: auto; min-height: 9rem; object-fit: cover; object-position: top; }
+.dialog__image--full { object-fit: contain; background: var(--tint); }
 .dialog__close { position: absolute; top: 0.75rem; right: 0.75rem; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; background: var(--white); color: var(--ink); transition: background-color 0.15s, color 0.15s; }
 .dialog__close:hover { background: var(--accent); color: var(--white); }
-.dialog__body { padding: 1.5rem; }
+.dialog__body { flex: none; padding: 1.5rem; }
 .dialog__title { margin-block: 0.25rem 0.75rem; color: var(--ink); font-size: 1.75rem; line-height: 2.25rem; letter-spacing: 0.04em; text-transform: uppercase; }
 .dialog__meta { margin-top: 1rem; color: var(--meta); }
 .dialog__credits { margin-top: 0.75rem; color: var(--ink); font-weight: 600; }
-.dialog__link { margin-top: 1.5rem; }
-.dialog__nav { display: flex; align-items: center; justify-content: space-between; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.dialog__link { margin-top: 1.25rem; }
+.dialog__nav { display: flex; align-items: center; justify-content: space-between; margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--line); }
 .dialog__buttons { display: flex; gap: 0.25rem; }
 .dialog__buttons button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; background: var(--cream); color: var(--ink); transition: background-color 0.15s, color 0.15s; }
 .dialog__buttons button:hover { background: var(--accent); color: var(--white); }
