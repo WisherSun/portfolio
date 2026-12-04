@@ -64,7 +64,7 @@ export default function ProjectDialog({ project, position, total, onStep, onClos
               target="_blank"
               rel="noreferrer"
             >
-              Visit the site <Icon name="external" size={16} />
+              {project.linkLabel ?? 'Visit the site'} <Icon name="external" size={16} />
             </a>
           )}
           <div className="dialog__nav">

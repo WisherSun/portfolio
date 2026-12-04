@@ -1,5 +1,5 @@
 // The image for each project is /public/images/<id>.webp
-// Optional: year (left out if unknown), credits and url (shown in the pop-up).
+// Optional: year (left out if unknown), credits, url and linkLabel (the link text, default "Visit the site").
 // full: true shows /images/<id>-full.webp uncropped in the pop-up (for a set of images);
 // fullBg colors the space around it.
 export const projects = [
@@ -21,6 +21,20 @@ export const projects = [
     meta: 'Design / Development',
     url: 'https://marketing-practice.netlify.app/',
     alt: 'Laptop showing the Lumivo marketing agency website',
+  },
+  {
+    id: 'portfolio-site',
+    title: 'Personal Portfolio',
+    badge: 'Web Design & Development',
+    text: 'This portfolio site: a responsive one-page showcase with filterable works, case-study pop-ups and scroll animations.',
+    meta: 'Design / Development',
+    credits: 'Designed and built from scratch with React and Vite: layout, typography, mockups and accessible interactions.',
+    url: 'https://github.com/WisherSun/portfolio',
+    linkLabel: 'View the code',
+    alt: 'The portfolio site shown in two browser windows and on a phone',
+    full: true,
+    fullBg: '#0e7670',
+    fullAlt: 'Portfolio home page and works grid in browser windows, with the mobile version on a phone',
   },
   {
     id: 'kraina-labels',
