@@ -51,7 +51,7 @@ export const skillGroups = [
   },
   {
     title: 'AI tools',
-    items: [{ name: 'Claude' }, { name: 'Google Stitch' }],
+    items: [{ name: 'Claude' }, { name: 'Claude Code' }, { name: 'Google Stitch' }],
   },
   {
     title: 'Languages',
