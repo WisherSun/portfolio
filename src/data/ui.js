@@ -20,7 +20,7 @@ export const ui = {
   current: { en: 'EN', uk: 'UA' },
   switchLabel: { en: 'Українська версія', uk: 'English version' },
 
-  heroEyebrow: { en: 'Creative Direction & Engineering', uk: 'Креативна дирекція та розробка' },
+  heroEyebrow: { en: 'Creative Direction & Engineering', uk: 'Графічний дизайн і фронтенд' },
   // [before, accented word, after]; an `after` starting with punctuation sticks to the accented word
   heroTitle: {
     en: ['Graphic designer who thinks in', 'type', 'and identity'],
