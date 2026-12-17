@@ -81,12 +81,12 @@ export const projects = [
     badge: badges.packaging,
     text: {
       en: 'Private-label bottle series for Zakarpatska Kraina mineral water, created for football and hockey clubs, hotels and businesses.',
-      uk: 'Серія іменних етикеток для мінеральної води «Закарпатська Країна», створена для футбольних і хокейних клубів, готелів та компаній.',
+      uk: 'Іменні етикетки для мінеральної води «Закарпатська Країна», створені для футбольних і хокейних клубів, готелів та компаній.',
     },
     meta: { en: 'Packaging / Labels', uk: 'Упаковка / Етикетки' },
     credits: {
       en: 'Designed the full label series: layout, typography and print-ready artwork for each client brand.',
-      uk: 'Розробила всю серію етикеток: макет, типографіку та готові до друку файли для бренду кожного клієнта.',
+      uk: 'Розробка етикеток: макет, типографіка та готові до друку файли для бренду кожного клієнта.',
     },
     alt: {
       en: 'Five Kraina mineral water bottles in a row with custom labels for Londonskaya, Desna, Hotel Kremin, Metalist 1925 and Zhytnia Sloza',
