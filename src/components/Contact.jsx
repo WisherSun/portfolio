@@ -1,15 +1,18 @@
 import { site, socials } from '../data/site.js'
+import { ui } from '../data/ui.js'
+import { useLang } from '../i18n.jsx'
 import Eyebrow from './Eyebrow.jsx'
 import Icon from './Icon.jsx'
 
 function SocialCard({ label, name, note, url }) {
+  const { t } = useLang()
   const content = (
     <>
-      <span className="social__label label-sm">{label}</span>
+      <span className="social__label label-sm">{t(label)}</span>
       <span className="social__name headline-sm">
         {name} <Icon name="external" size={16} />
       </span>
-      <span className="social__note">{note}</span>
+      <span className="social__note">{t(note)}</span>
     </>
   )
   return url ? (
@@ -20,19 +23,19 @@ function SocialCard({ label, name, note, url }) {
 }
 
 export default function Contact() {
+  const { t } = useLang()
   return (
     <section className="section container contact" id="contact">
       <div className="contact__panel">
         <div className="contact__content">
-          <Eyebrow>Initiate Collaboration</Eyebrow>
-          <h2 className="display">Let’s work together</h2>
+          <Eyebrow>{t(ui.contactEyebrow)}</Eyebrow>
+          <h2 className="display">{t(ui.contactTitle)}</h2>
           <p className="contact__text">
-            Open for freelance brand identities, typography commissions, and front-end development
-            collaborations.
+            {t(ui.contactText)}
           </p>
           <a className="button button--accent contact__cta label-md" href={`mailto:${site.email}`}>
             <Icon name="mail" />
-            <span>Get in Touch ({site.email})</span>
+            <span>{t(ui.getInTouch)} ({site.email})</span>
           </a>
           <div className="contact__socials">
             {socials.map((social) => (
@@ -41,7 +44,7 @@ export default function Contact() {
           </div>
           <p className="contact__location label-sm">
             <Icon name="pin" size={16} className="accent" />
-            Based in {site.location} · Working Worldwide
+            {t(ui.basedIn)}
           </p>
         </div>
       </div>

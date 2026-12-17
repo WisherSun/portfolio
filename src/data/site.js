@@ -1,127 +1,173 @@
 // Everything personal lives here. Links left as '' are not clickable yet.
+// A text is either a plain string (same in both languages) or { en, uk }.
 export const site = {
-  name: 'Olena Kolomiichuk',
-  role: 'Graphic Designer',
+  name: { en: 'Olena Kolomiichuk', uk: 'Олена Коломійчук' },
+  role: { en: 'Graphic Designer', uk: 'Графічна дизайнерка' },
   email: 'lenafcdk@gmail.com',
   phone: '+380951794650',
   phoneLabel: '+380 95 179 46 50',
-  location: 'Ukraine',
+  location: { en: 'Ukraine', uk: 'Україна' },
   // PDF in /public. If left empty, "Download CV" opens an email requesting the CV.
   cvUrl: '/Olena_Kolomiichuk_Graphic_Designer_CV.pdf',
 }
 
 export const navItems = [
-  { id: 'about', label: 'About' },
-  { id: 'works', label: 'Works' },
-  { id: 'contact', label: 'Contact' },
+  { id: 'about', label: { en: 'About', uk: 'Про мене' } },
+  { id: 'works', label: { en: 'Works', uk: 'Роботи' } },
+  { id: 'contact', label: { en: 'Contact', uk: 'Контакти' } },
 ]
 
-export const disciplines = ['Typography', 'Visual Identity', 'Illustration', 'Front-end']
+export const disciplines = [
+  { en: 'Typography', uk: 'Типографіка' },
+  { en: 'Visual Identity', uk: 'Графічний дизайн' },
+  { en: 'Illustration', uk: 'Ілюстрація' },
+  { en: 'Front-end', uk: 'Фронтенд' },
+]
 
 // value parts: a number counts up, { accent } is shown in the accent color, a string is plain.
 export const metrics = [
   {
-    label: 'Global Impact',
+    label: { en: 'Global Impact', uk: 'Глобальний вплив' },
     value: [3300, { accent: '+' }],
-    text: 'Design assets published on international marketplaces.',
+    text: {
+      en: 'Design assets published on international marketplaces.',
+      uk: 'Дизайн-ресурсів опубліковано на міжнародних маркетплейсах.',
+    },
   },
   {
-    label: 'Experience',
-    value: [7, { accent: ' Years' }],
-    text: 'In graphic design, with work on Freepik, Shutterstock, and Envato Elements.',
+    label: { en: 'Experience', uk: 'Досвід' },
+    value: [7, { accent: { en: ' Years', uk: ' років' } }],
+    text: {
+      en: 'In graphic design, with work on Freepik, Shutterstock, and Envato Elements.',
+      uk: 'У графічному дизайні: роботи на Freepik, Shutterstock та Envato Elements.',
+    },
   },
   {
-    label: 'Dual Discipline',
-    value: ['Designer', { accent: ' & ' }, 'Dev'],
-    text: 'Bridging refined aesthetic craft with semantic, accessible front-end web engineering.',
+    label: { en: 'Dual Discipline', uk: 'Дві спеціалізації' },
+    value: [{ en: 'Designer', uk: 'Дизайн' }, { accent: ' & ' }, { en: 'Dev', uk: 'Код' }],
+    text: {
+      en: 'Bridging refined aesthetic craft with semantic, accessible front-end web engineering.',
+      uk: 'Поєдную естетику дизайну із семантичною та доступною фронтенд-розробкою.',
+    },
   },
 ]
 
 export const skillGroups = [
   {
-    title: 'Design',
+    title: { en: 'Design', uk: 'Дизайн' },
     items: [{ name: 'Figma' }, { name: 'Adobe Illustrator' }, { name: 'Adobe Photoshop' }],
   },
   {
-    title: 'Development',
+    title: { en: 'Development', uk: 'Розробка' },
     items: [
       { name: 'HTML & CSS' }, { name: 'JavaScript' }, { name: 'React' },
       { name: 'REST API' }, { name: 'Supabase' }, { name: 'Git' },
     ],
   },
   {
-    title: 'AI tools',
+    title: { en: 'AI tools', uk: 'ШІ-інструменти' },
     items: [{ name: 'Claude' }, { name: 'Claude Code' }, { name: 'Google Stitch' }],
   },
   {
-    title: 'Languages',
+    title: { en: 'Languages', uk: 'Мови' },
     items: [
-      { name: 'Italian', level: 'Good command' },
-      { name: 'English', level: 'B1–B2' },
-      { name: 'Ukrainian', level: 'Native' },
-      { name: 'Russian', level: 'Advanced' },
+      { name: { en: 'Italian', uk: 'Італійська' }, level: { en: 'Good command', uk: 'добре володію' } },
+      { name: { en: 'English', uk: 'Англійська' }, level: 'B1–B2' },
+      { name: { en: 'Ukrainian', uk: 'Українська' }, level: { en: 'Native', uk: 'рідна' } },
+      { name: { en: 'Russian', uk: 'російська' }, level: { en: 'Advanced', uk: 'високий рівень' } },
     ],
   },
 ]
 
 export const experience = [
   {
-    period: '2019 – Present',
-    title: 'Graphic Content Contributor',
+    period: { en: '2019 – Present', uk: '2019 – дотепер' },
+    title: { en: 'Graphic Content Contributor', uk: 'Авторка графічного контенту' },
     place: 'Freepik, Shutterstock',
-    note: '3,300+ design assets published',
+    note: { en: '3,300+ design assets published', uk: 'Опубліковано понад 3 300 дизайн-ресурсів' },
   },
   {
     period: '2022 – 2024',
-    title: 'Graphic Designer (Freelance)',
+    title: { en: 'Graphic Designer (Freelance)', uk: 'Графічна дизайнерка (фриланс)' },
     place: 'Envato Elements',
-    note: 'Designed graphic assets for the marketplace',
+    note: { en: 'Designed graphic assets for the marketplace', uk: 'Створювала графічні ресурси для маркетплейсу' },
   },
   {
     period: '2024 – 2026',
-    title: 'Front-End Development Teacher',
-    place: '“LOGIKA” Programming School, Ukraine',
-    note: 'Taught HTML, CSS and JavaScript to students',
+    title: { en: 'Front-End Development Teacher', uk: 'Викладачка фронтенд-розробки' },
+    place: { en: '“LOGIKA” Programming School, Ukraine', uk: 'Школа програмування «LOGIKA», Україна' },
+    note: { en: 'Taught HTML, CSS and JavaScript to students', uk: 'Викладала студентам HTML, CSS та JavaScript' },
   },
   {
-    period: 'Oct 2024 – Feb 2025',
-    title: 'Front-End Developer (Trainee)',
-    place: 'GDP Analytics, Italy',
-    note: 'Front-end development of web interfaces',
+    period: { en: 'Oct 2024 – Feb 2025', uk: 'жовт. 2024 – лют. 2025' },
+    title: { en: 'Front-End Developer (Trainee)', uk: 'Фронтенд-розробниця (стажування)' },
+    place: { en: 'GDP Analytics, Italy', uk: 'GDP Analytics, Італія' },
+    note: { en: 'Front-end development of web interfaces', uk: 'Фронтенд-розробка вебінтерфейсів' },
   },
   {
-    period: 'Dec 2025 – Jun 2026',
-    title: 'Software Engineer',
-    place: 'Trypillia Paper and Cardboard Mill, Ukraine',
-    note: 'Backend development and database management',
+    period: { en: 'Dec 2025 – Jun 2026', uk: 'груд. 2025 – черв. 2026' },
+    title: { en: 'Software Engineer', uk: 'Інженерка-програмістка' },
+    place: { en: 'Trypillia Paper and Cardboard Mill, Ukraine', uk: 'Трипільський паперово-картонний комбінат, Україна' },
+    note: { en: 'Backend development and database management', uk: 'Бекенд-розробка та адміністрування баз даних' },
   },
 ]
 
 export const education = [
   {
     year: 2024,
-    period: 'Sep 2023 – Dec 2024',
-    title: 'Master’s Degree in Computer Science',
-    place: 'State University “Kyiv Aviation Institute”, Kyiv, Ukraine',
+    period: { en: 'Sep 2023 – Dec 2024', uk: 'вер. 2023 – груд. 2024' },
+    title: { en: 'Master’s Degree in Computer Science', uk: 'Магістр комп’ютерних наук' },
+    place: {
+      en: 'State University “Kyiv Aviation Institute”, Kyiv, Ukraine',
+      uk: 'Державний університет «Київський авіаційний інститут», Київ, Україна',
+    },
   },
   {
     year: 2017,
-    period: 'Sep 2014 – May 2017',
-    title: 'Bachelor’s Degree in Construction',
-    place: 'Kyiv National University of Construction and Architecture',
+    period: { en: 'Sep 2014 – May 2017', uk: 'вер. 2014 – трав. 2017' },
+    title: { en: 'Bachelor’s Degree in Construction', uk: 'Бакалавр будівництва' },
+    place: {
+      en: 'Kyiv National University of Construction and Architecture',
+      uk: 'Київський національний університет будівництва і архітектури',
+    },
   },
   {
     year: 2014,
-    period: 'Sep 2010 – May 2014',
-    title: 'Junior Specialist Diploma in Building Design',
-    place:
-      'College of Construction, Architecture and Design, Kyiv National University of Construction and Architecture',
+    period: { en: 'Sep 2010 – May 2014', uk: 'вер. 2010 – трав. 2014' },
+    title: {
+      en: 'Junior Specialist Diploma in Building Design',
+      uk: 'Диплом молодшого спеціаліста з проєктування будівель',
+    },
+    place: {
+      en: 'College of Construction, Architecture and Design, Kyiv National University of Construction and Architecture',
+      uk: 'Коледж будівництва, архітектури та дизайну Київського національного університету будівництва і архітектури',
+    },
   },
 ]
 
 export const socials = [
-  { label: 'Portfolio', name: 'Freepik', note: '3,300+ Assets', url: 'https://magnific.com/author/user16565305' },
-  { label: 'Inspiration', name: 'Pinterest', note: 'Boards & Type', url: 'https://www.pinterest.com/SunWisher_/' },
-  { label: 'Development', name: 'GitHub', note: 'Code Repos', url: 'https://github.com/WisherSun' },
-  { label: 'Network', name: 'LinkedIn', note: 'Professional', url: 'https://www.linkedin.com/in/olena-kolomiichuk/' },
+  {
+    label: { en: 'Portfolio', uk: 'Портфоліо' },
+    name: 'Freepik',
+    note: { en: '3,300+ Assets', uk: '3 300+ ресурсів' },
+    url: 'https://magnific.com/author/user16565305',
+  },
+  {
+    label: { en: 'Inspiration', uk: 'Натхнення' },
+    name: 'Pinterest',
+    note: { en: 'Boards & Type', uk: 'Дошки та шрифти' },
+    url: 'https://www.pinterest.com/SunWisher_/',
+  },
+  {
+    label: { en: 'Development', uk: 'Розробка' },
+    name: 'GitHub',
+    note: { en: 'Code Repos', uk: 'Репозиторії коду' },
+    url: 'https://github.com/WisherSun',
+  },
+  {
+    label: { en: 'Network', uk: 'Нетворкінг' },
+    name: 'LinkedIn',
+    note: { en: 'Professional', uk: 'Професійний профіль' },
+    url: 'https://www.linkedin.com/in/olena-kolomiichuk/',
+  },
 ]

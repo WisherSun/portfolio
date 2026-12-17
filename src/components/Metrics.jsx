@@ -1,12 +1,15 @@
 import { useEffect, useRef, useState } from 'react'
 import { metrics } from '../data/site.js'
+import { ui } from '../data/ui.js'
+import { useLang } from '../i18n.jsx'
 import Eyebrow from './Eyebrow.jsx'
 
 const DURATION_MS = 1600
-const format = (n) => n.toLocaleString('en-US')
 
 // Counts from 0 up to `to` each time the number scrolls into view.
 function CountUp({ to }) {
+  const { lang } = useLang()
+  const format = (n) => n.toLocaleString(lang === 'uk' ? 'uk-UA' : 'en-US')
   const ref = useRef(null)
   const [value, setValue] = useState(to)
 
@@ -46,24 +49,25 @@ function CountUp({ to }) {
 }
 
 export default function Metrics() {
+  const { t } = useLang()
   return (
-    <section className="metrics" aria-label="Highlights">
+    <section className="metrics" aria-label={t(ui.highlights)}>
       <div className="container metrics__grid">
         {metrics.map(({ label, value, text }) => (
-          <div key={label} className="metrics__item">
-            <Eyebrow>{label}</Eyebrow>
+          <div key={label.en} className="metrics__item">
+            <Eyebrow>{t(label)}</Eyebrow>
             <p className="metrics__value">
               {value.map((part, i) =>
                 typeof part === 'number' ? (
                   <CountUp key={i} to={part} />
                 ) : part.accent ? (
-                  <span key={i} className="accent">{part.accent}</span>
+                  <span key={i} className="accent">{t(part.accent)}</span>
                 ) : (
-                  <span key={i}>{part}</span>
+                  <span key={i}>{t(part)}</span>
                 ),
               )}
             </p>
-            <p className="metrics__text">{text}</p>
+            <p className="metrics__text">{t(text)}</p>
           </div>
         ))}
       </div>

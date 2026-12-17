@@ -1,17 +1,21 @@
 import { Fragment } from 'react'
 import { disciplines } from '../data/site.js'
+import { ui } from '../data/ui.js'
+import { useLang } from '../i18n.jsx'
 import Eyebrow from './Eyebrow.jsx'
 import Icon from './Icon.jsx'
 
 export default function Hero({ onExplore }) {
+  const { t } = useLang()
+  const [before, accent, after] = t(ui.heroTitle)
   return (
     <section className="hero container" id="top">
       <div className="hero__content">
-        <Eyebrow>Creative Direction &amp; Engineering</Eyebrow>
+        <Eyebrow>{t(ui.heroEyebrow)}</Eyebrow>
         <h1 className="display">
-          Graphic designer who thinks in{' '}
+          {before}{' '}
           <span className="hero__accent">
-            type
+            {accent}
             <svg viewBox="0 0 160 16" fill="none" preserveAspectRatio="none" aria-hidden="true">
               <path
                 d="M2 11C35 4 85 2 158 8C110 5 45 7 12 14"
@@ -21,23 +25,24 @@ export default function Hero({ onExplore }) {
                 strokeLinejoin="round"
               />
             </svg>
-          </span>{' '}
-          and identity
+          </span>
+          {/^[,.!?]/.test(after) ? '' : ' '}
+          {after}
         </h1>
         <p className="hero__disciplines">
           {disciplines.map((item, i) => (
-            <Fragment key={item}>
+            <Fragment key={item.en}>
               {i > 0 && <span className="accent" aria-hidden="true">/</span>}
-              <span>{item}</span>
+              <span>{t(item)}</span>
             </Fragment>
           ))}
         </p>
         <div className="hero__actions">
           <a className="button button--dark label-md" href="#works">
-            View Selected Works <Icon name="down" size={18} />
+            {t(ui.viewWorks)} <Icon name="down" size={18} />
           </a>
           <button type="button" className="button button--light label-md" onClick={onExplore}>
-            Explore Case Studies <Icon name="right" size={18} />
+            {t(ui.exploreCases)} <Icon name="right" size={18} />
           </button>
         </div>
       </div>

@@ -10,15 +10,18 @@ import Education from './components/Education.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 import ProjectDialog from './components/ProjectDialog.jsx'
+import { ui } from './data/ui.js'
+import { useLang } from './i18n.jsx'
 
 export default function App() {
   // The open case study. Keeping its list makes prev/next stay inside the active filter.
+  const { t } = useLang()
   const [open, setOpen] = useState(null)
   const openProject = (list, index) => setOpen({ list, index })
 
   return (
     <>
-      <a className="skip-link" href="#about">Skip to content</a>
+      <a className="skip-link" href="#about">{t(ui.skip)}</a>
       <Header />
       <main>
         <Hero onExplore={() => openProject(projects, 0)} />
