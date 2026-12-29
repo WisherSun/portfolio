@@ -7,6 +7,7 @@ import Metrics from './components/Metrics.jsx'
 import About from './components/About.jsx'
 import Experience from './components/Experience.jsx'
 import Education from './components/Education.jsx'
+import Recommendations from './components/Recommendations.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 import ProjectDialog from './components/ProjectDialog.jsx'
@@ -30,6 +31,7 @@ export default function App() {
         <Experience />
         <Education />
         <Works onOpen={openProject} />
+        <Recommendations />
         <Contact />
       </main>
       <Footer />

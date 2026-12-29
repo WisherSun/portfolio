@@ -171,3 +171,41 @@ export const socials = [
     url: 'https://www.linkedin.com/in/olena-kolomiichuk/',
   },
 ]
+
+// Recommendation letters. The scans live in public/letters; the quotes are taken from them
+// (the Ukrainian quotes are translations of the English originals).
+export const recommendations = [
+  {
+    id: 'trypillia',
+    quote: {
+      en: 'One of Olena’s strongest qualities is her ability to learn quickly and adapt to new tasks and technologies.',
+      uk: 'Одна з найсильніших якостей Олени — здатність швидко вчитися та адаптуватися до нових задач і технологій.',
+    },
+    name: { en: 'Serhii Chechko', uk: 'Сергій Чечко' },
+    role: { en: 'Head of IT Department', uk: 'Керівник ІТ-відділу' },
+    company: { en: 'Trypilskyi Package Mill', uk: 'Трипільський пакувальний комбінат' },
+    date: { en: 'Jun 2026', uk: 'черв. 2026' },
+  },
+  {
+    id: 'gdp-analytics',
+    quote: {
+      en: 'Olena showed a solid willingness to learn and improve. She was reliable, respectful, and pleasant to work with.',
+      uk: 'Олена виявила щире прагнення вчитися та вдосконалюватися. Вона була надійною, ввічливою та приємною в роботі.',
+    },
+    name: { en: 'Dr. Giovanni Battista Gardino', uk: 'Д-р Джованні Баттіста Гардіно' },
+    role: { en: 'Chief Executive Officer', uk: 'Генеральний директор' },
+    company: { en: 'GDP Analytics, Italy', uk: 'GDP Analytics, Італія' },
+    date: { en: 'May 2026', uk: 'трав. 2026' },
+  },
+  {
+    id: 'logika',
+    quote: {
+      en: 'Olena proved to be a responsible and well-organized educator who is able to connect with students and explain complex topics in a clear and accessible way.',
+      uk: 'Олена зарекомендувала себе як відповідальна й організована викладачка, яка вміє знайти підхід до учнів і пояснити складні теми чітко та доступно.',
+    },
+    name: { en: 'Kateryna Podenako', uk: 'Катерина Поденако' },
+    role: { en: 'Director of LOGIKA School', uk: 'Директорка школи LOGIKA' },
+    company: { en: 'Ukrainka, Obukhiv', uk: 'Українка, Обухів' },
+    date: { en: 'May 2026', uk: 'трав. 2026' },
+  },
+]

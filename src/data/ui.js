@@ -46,6 +46,9 @@ export const ui = {
   experienceTitle: { en: 'Experience', uk: 'Досвід' },
   educationTitle: { en: 'Education', uk: 'Освіта' },
 
+  recommendationsTitle: { en: 'Recommendations', uk: 'Рекомендації' },
+  readLetter: { en: 'Read the letter', uk: 'Читати лист (англ.)' },
+  letterAlt: { en: 'Recommendation letter', uk: 'Рекомендаційний лист' },
   worksTitle: { en: 'Selected Works', uk: 'Вибрані роботи' },
   filterLabel: { en: 'Filter projects', uk: 'Фільтр проєктів' },
   all: { en: 'All', uk: 'Усі' },
