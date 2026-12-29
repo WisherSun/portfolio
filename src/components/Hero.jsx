@@ -19,6 +19,7 @@ export default function Hero({ onExplore }) {
             <svg viewBox="0 0 160 16" fill="none" preserveAspectRatio="none" aria-hidden="true">
               <path
                 d="M2 11C35 4 85 2 158 8C110 5 45 7 12 14"
+                pathLength="1"
                 stroke="currentColor"
                 strokeWidth="3"
                 strokeLinecap="round"

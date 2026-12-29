@@ -107,6 +107,16 @@ ul { padding: 0; list-style: none; }
 .hero__disciplines { display: flex; flex-wrap: wrap; gap: 0.25rem 0.75rem; margin: 1rem 0 2.5rem; color: var(--muted); font-size: 1.125rem; font-weight: 500; line-height: 1.5rem; letter-spacing: 0.025em; text-transform: uppercase; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 1rem; }
 
+/* Hero entrance: parts rise in one after another, starting 0.3s after load */
+.hero__content > * { animation: hero-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.hero__content > :nth-child(1) { animation-delay: 0.3s; }
+.hero__content > :nth-child(2) { animation-delay: 0.42s; }
+.hero__content > :nth-child(3) { animation-delay: 0.54s; }
+.hero__content > :nth-child(4) { animation-delay: 0.66s; }
+.hero__accent path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: hero-draw 0.8s ease-out 1s forwards; }
+@keyframes hero-in { from { opacity: 0; transform: translateY(1.5rem); } }
+@keyframes hero-draw { to { stroke-dashoffset: 0; } }
+
 /* Works */
 .works__head { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2.5rem; }
 .works__head .section-title { margin: 0; }
@@ -301,5 +311,6 @@ a.social:hover .social__name { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .journey__content, .degree, .degree::before, .skills__list li { opacity: 1; transform: none; }
+  .hero__accent path { stroke-dashoffset: 0; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
